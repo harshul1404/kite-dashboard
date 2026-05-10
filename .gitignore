@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+*.log
+
+# Expo
+mobile/.expo/
+mobile/android/
+mobile/ios/
+
+# NSE-MCP build artifacts (rebuild with: cd nse-lib && npm run build)
+nse-lib/dist/
+nse-lib/node_modules/
