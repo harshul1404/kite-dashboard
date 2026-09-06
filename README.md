@@ -2,7 +2,7 @@
 
 A mobile app (React Native / Expo) that syncs your Zerodha Kite holdings and shows 24-hour NSE market updates for each stock you hold.
 
-## Architecture
+## Architecture Overview
 
 ```
 Kite-Portfolio-App/
